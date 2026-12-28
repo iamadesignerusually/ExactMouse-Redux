@@ -4,7 +4,7 @@
 
 Many gamers used the **SteelSeries ExactMouse Tool** to disable the Mac's mouse acceleration curve. That tool dates from 2010 and **stopped working properly on macOS 27**: it only runs through Rosetta, its settings no longer reliably reach the mouse, and *Start on Log On* has been broken since macOS 13.
 
-That is what inspired **ExactMouse Redux**: an independent rebuild from scratch for current macOS (*Redux* means "brought back"). You get the same three modes and the same menu bar workflow, plus live mouse diagnostics. It runs natively on **Apple Silicon (M1–M5) and Intel**, from macOS 14.4 Sonoma up to **macOS 27**. It works with any mouse: SteelSeries, Logitech, Razer, Zowie and others.
+That is what inspired **ExactMouse Redux**: an independent rebuild from scratch for current macOS (*Redux* means "brought back"). You get the same three modes and the same menu bar workflow, plus live mouse diagnostics. It runs natively on **Apple Silicon (M1–M5)** from macOS 14.4 Sonoma up to **macOS 27**, and on **Intel** Macs up to macOS 26 (macOS 27 no longer supports Intel Macs). It works with any mouse: SteelSeries, Logitech, Razer, Zowie and others.
 
 <p align="center">
   <a href="https://github.com/iamadesignerusually/ExactMouse-Redux/releases/latest/download/ExactMouseRedux.dmg"><img alt="Download for macOS" height="44" src="https://img.shields.io/badge/Download%20for%20macOS-DMG-0A84FF?style=for-the-badge&logo=apple&logoColor=white"></a>
@@ -16,7 +16,7 @@ That is what inspired **ExactMouse Redux**: an independent rebuild from scratch 
   <a href="https://github.com/iamadesignerusually/ExactMouse-Redux/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/iamadesignerusually/ExactMouse-Redux/total?label=downloads"></a>
   <img alt="macOS 14.4+" src="https://img.shields.io/badge/macOS-14.4%2B-black">
   <img alt="Universal" src="https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-black">
-  <br><sub>Free · Apple Silicon &amp; Intel · macOS 14.4 – 27 · <a href="https://github.com/iamadesignerusually/ExactMouse-Redux/releases">all versions</a> · <a href="CHANGELOG.md">changelog</a></sub>
+  <br><sub>Free · Apple Silicon: macOS 14.4 – 27 · Intel: macOS 14.4 – 26 · <a href="https://github.com/iamadesignerusually/ExactMouse-Redux/releases">all versions</a> · <a href="CHANGELOG.md">changelog</a></sub>
 </p>
 
 [Deutsch](README.de.md) · [Legal notice](LEGAL.md) · [License & EULA (draft)](LICENSE)
@@ -30,11 +30,28 @@ Newly built copies include the text offline under **About ExactMouse Redux → L
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/details-dark.png">
-    <img src="docs/details-light.png" width="440" alt="Mouse details window (example data)">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/menu-dark.png">
+    <img src="docs/menu-light.png" width="350" alt="ExactMouse Redux menu with the main mouse, the three modes and further devices (example data)">
   </picture>
-  <br><sub>Mouse details window (example data)</sub>
+  <br><sub>The menu: main mouse, mode and further devices. All pictures show version 3.18.0 with example data.</sub>
 </p>
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="docs/settings-mouse.png" width="400" alt="Settings, Mouse tab: mode and linear speed"><br><sub>Mode and speed without acceleration</sub></td>
+    <td width="50%" align="center"><img src="docs/settings-buttons.png" width="400" alt="Settings, Devices tab: buttons and macros"><br><sub>Buttons &amp; macros (Pro)</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/settings-statistics.png" width="400" alt="Settings, Statistics tab: distance and clicks"><br><sub>Statistics</sub></td>
+    <td width="50%" align="center"><img src="docs/settings-aim.png" width="400" alt="Settings, Apps tab: aim check"><br><sub>Aim check (Pro)</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/settings-appearance.png" width="400" alt="Settings, General tab: menu bar icon styles"><br><sub>The four menu bar icon styles</sub></td>
+    <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/details-dark.png"><img src="docs/details-light.png" width="320" alt="Mouse details window with polling rate and connection"></picture><br><sub>Mouse details &amp; measurement</sub></td>
+  </tr>
+</table>
 
 ## Features
 
@@ -42,9 +59,9 @@ Newly built copies include the text offline under **About ExactMouse Redux → L
 
   | Menu | Icon | What it does |
   |---|---|---|
-  | **ExactMouse: Always On** | 🟢 | Acceleration off, re-applied every 5 s and right after a mouse connects or the Mac wakes. Wins against games, apps and System Settings. |
-  | **ExactMouse: On** | 🟡 | Acceleration off. If System Settings or an app changes the mouse settings, it accepts the change, remembers it and switches to *Off*. |
-  | **ExactMouse: Off** | 🔴 | Normal macOS acceleration, with the value that was active before. |
+  | **ExactMouse: Always On** | green dot | Acceleration off, re-applied every 5 s and right after a mouse connects or the Mac wakes. Wins against games, apps and System Settings. |
+  | **ExactMouse: On** | yellow dot | Acceleration off. If System Settings or an app changes the mouse settings, it accepts the change, remembers it and switches to *Off*. |
+  | **ExactMouse: Off** | red dot | Normal macOS acceleration, with the value that was active before. |
 
 - **Main input device at the top of the menu**, with a real battery gauge and estimated remaining time (or a USB icon for wired mice), vendor, type, connection, polling rate and acceleration state at a glance.
 - **Polished menu**: a click on a device slides to its page right in the menu (with a back button). The main device is a card (connection, Bluetooth signal, state, battery), the three modes as tiles and every further device on one line. Each row has the same width and a quiet hover. Main device, mode and devices at a glance, everything else in the **settings window** (⌘,): six tabs (General, Mouse, Devices, Apps, Statistics, Pro), each with a small side menu (e.g. Mouse → Movement · Trackpads · Scrolling), plus a **searchable Help**.
@@ -97,7 +114,7 @@ Uninstall: `… | bash -s -- --uninstall`, and add `--purge` to remove the setti
 3. Start the app. The app is free and not notarized by Apple, so macOS says it *"could not verify"* the app. Click **Done**.
 4. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to *ExactMouse Redux*, then confirm with your password. You only have to do this once.
 
-Requires **macOS 14.4 or later**, on Apple Silicon or Intel (universal binary).
+Requires **macOS 14.4 or later**, on Apple Silicon or Intel (universal binary). Intel Macs end with macOS 26, because macOS 27 runs on Apple Silicon only.
 
 **Permissions.** Turning off acceleration needs no permission. The live measurements in *Mouse Details* need **Input Monitoring** (System Settings → Privacy & Security → Input Monitoring). The project documents these live measurements as processed locally while the details window is open. See [LEGAL.md](LEGAL.md) for the documented update requests and privacy review status.
 

@@ -2,9 +2,9 @@
 
 **Eine kostenlose Alternative zum SteelSeries ExactMouse Tool für macOS, inspiriert vom Original. Schaltet die Mausbeschleunigung am Mac ab, für präzise, lineare 1:1-Mausbewegung.**
 
-Viele Gamer haben mit dem **SteelSeries ExactMouse Tool** die Mausbeschleunigung am Mac abgeschaltet. Das Tool stammt von 2010 und **funktioniert unter macOS 27 nicht mehr richtig**: Es läuft nur über Rosetta, seine Einstellung kommt nicht mehr zuverlässig bei der Maus an, und „Start on Log On" geht seit macOS 13 nicht mehr.
+Viele Gamer haben mit dem **SteelSeries ExactMouse Tool** die Mausbeschleunigung am Mac abgeschaltet. Das Tool stammt von 2010 und **funktioniert unter macOS 27 nicht mehr richtig**: Es läuft nur über Rosetta, seine Einstellung kommt nicht mehr zuverlässig bei der Maus an, und „Start on Log On“ geht seit macOS 13 nicht mehr.
 
-Das war die Inspiration für **ExactMouse Redux**: ein eigenständiger Neubau für aktuelles macOS (*Redux* heißt „zurückgebracht"). Du bekommst dieselben drei Modi und dieselbe Bedienung über die Menüleiste, dazu Live-Diagnose für die Maus. Es läuft nativ auf **Apple Silicon und Intel**, von macOS 14.4 bis **macOS 27**, und mit jeder Maus.
+Das war die Inspiration für **ExactMouse Redux**: ein eigenständiger Neubau für aktuelles macOS (*Redux* heißt „zurückgebracht“). Du bekommst dieselben drei Modi und dieselbe Bedienung über die Menüleiste, dazu Live-Diagnose für die Maus. Es läuft nativ auf **Apple Silicon** von macOS 14.4 bis **macOS 27** und auf **Intel**-Macs bis macOS 26 (macOS 27 unterstützt keine Intel-Macs mehr), mit jeder Maus.
 
 <p align="center">
   <a href="https://github.com/iamadesignerusually/ExactMouse-Redux/releases/latest/download/ExactMouseRedux.dmg"><img alt="Download für macOS" height="44" src="https://img.shields.io/badge/Download%20f%C3%BCr%20macOS-DMG-0A84FF?style=for-the-badge&logo=apple&logoColor=white"></a>
@@ -16,7 +16,7 @@ Das war die Inspiration für **ExactMouse Redux**: ein eigenständiger Neubau f�
   <a href="https://github.com/iamadesignerusually/ExactMouse-Redux/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/iamadesignerusually/ExactMouse-Redux/total?label=downloads"></a>
   <img alt="macOS 14.4+" src="https://img.shields.io/badge/macOS-14.4%2B-black">
   <img alt="Universal" src="https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-black">
-  <br><sub>Kostenlos · Apple Silicon &amp; Intel · macOS 14.4 – 27 · <a href="https://github.com/iamadesignerusually/ExactMouse-Redux/releases">alle Versionen</a> · <a href="CHANGELOG.md">Changelog</a></sub>
+  <br><sub>Kostenlos · Apple Silicon: macOS 14.4 – 27 · Intel: macOS 14.4 – 26 · <a href="https://github.com/iamadesignerusually/ExactMouse-Redux/releases">alle Versionen</a> · <a href="CHANGELOG.md">Changelog</a></sub>
 </p>
 
 [English](README.md) · [Rechtliche Hinweise](LEGAL.md) · [Lizenz & EULA (Entwurf)](LICENSE)
@@ -28,13 +28,38 @@ Neu gebaute Kopien enthalten den Text offline unter **Über ExactMouse Redux →
 > Inspiriert wurde es vom SteelSeries ExactMouse Tool, die Idee zum Original stammt von SteelSeries. SteelSeries und ExactMouse sind Marken bzw. eingetragene Marken der SteelSeries ApS. Sie werden hier nur verwendet, um diese Inspiration zu nennen und die Kompatibilität zu beschreiben.
 > Das Projekt beschreibt die App als unabhängige Neuimplementierung mit macOS-Schnittstellen. Die dokumentierte Herkunft und die noch erforderliche Prüfung stehen in [LEGAL.md](LEGAL.md).
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/de/menu-dark.png">
+    <img src="docs/de/menu-light.png" width="350" alt="Menü von ExactMouse Redux mit Hauptmaus, den drei Modi und weiteren Geräten (Beispieldaten)">
+  </picture>
+  <br><sub>Das Menü: Hauptmaus, Modus und weitere Geräte. Alle Bilder zeigen Version 3.18.0 mit Beispieldaten.</sub>
+</p>
+
+## Bilder
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="docs/de/settings-mouse.png" width="400" alt="Einstellungen, Tab Maus: Modus und lineares Tempo"><br><sub>Modus und Tempo ohne Beschleunigung</sub></td>
+    <td width="50%" align="center"><img src="docs/de/settings-buttons.png" width="400" alt="Einstellungen, Tab Geräte: Tasten und Makros"><br><sub>Tasten &amp; Makros (Pro)</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/de/settings-statistics.png" width="400" alt="Einstellungen, Tab Statistik: Mausweg und Klicks"><br><sub>Statistik</sub></td>
+    <td width="50%" align="center"><img src="docs/de/settings-aim.png" width="400" alt="Einstellungen, Tab Apps: Aim-Check"><br><sub>Aim-Check (Pro)</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/de/settings-appearance.png" width="400" alt="Einstellungen, Tab Allgemein: Symbol-Stile für die Menüleiste"><br><sub>Die vier Symbol-Stile für die Menüleiste</sub></td>
+    <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/de/details-dark.png"><img src="docs/de/details-light.png" width="320" alt="Fenster Maus-Details mit Abfragerate und Verbindung"></picture><br><sub>Maus-Details &amp; Messung</sub></td>
+  </tr>
+</table>
+
 ## Funktionen
 
 | Menü | Symbol | Was passiert |
 |---|---|---|
-| **ExactMouse: Always On** | 🟢 | Beschleunigung aus, alle 5 s sowie direkt nach dem Anschließen einer Maus und nach dem Aufwachen erneut gesetzt. Setzt sich gegen Spiele, Apps und die Systemeinstellungen durch. |
-| **ExactMouse: On** | 🟡 | Beschleunigung aus. Ändern die Systemeinstellungen oder eine App die Mauseinstellungen, wird das akzeptiert und gemerkt, und die App schaltet auf *Off*. |
-| **ExactMouse: Off** | 🔴 | Normale macOS-Beschleunigung mit dem vorherigen Wert. |
+| **ExactMouse: Always On** | grüner Punkt | Beschleunigung aus, alle 5 s sowie direkt nach dem Anschließen einer Maus und nach dem Aufwachen erneut gesetzt. Setzt sich gegen Spiele, Apps und die Systemeinstellungen durch. |
+| **ExactMouse: On** | gelber Punkt | Beschleunigung aus. Ändern die Systemeinstellungen oder eine App die Mauseinstellungen, wird das akzeptiert und gemerkt, und die App schaltet auf *Off*. |
+| **ExactMouse: Off** | roter Punkt | Normale macOS-Beschleunigung mit dem vorherigen Wert. |
 
 - **Haupt-Eingabegerät ganz oben im Menü** mit echter Akku-Anzeige und geschätzter Restlaufzeit (bei Kabel ein USB-Symbol), Hersteller, Typ, Verbindung, Abfragerate und Beschleunigungs-Status auf einen Blick.
 - **Hochwertiges Menü**: Ein Klick auf ein Gerät gleitet direkt im Menü zu seiner Seite (mit Zurück-Knopf). Das Hauptgerät ist eine Karte (Verbindung, Bluetooth-Signal, Zustand, Akku), die drei Modi als Kacheln und jedes weitere Gerät in einer Zeile. Alle Zeilen haben dieselbe Breite und einen ruhigen Hover. Hauptgerät, Modus und Geräte auf einen Blick, alles Weitere im **Einstellungsfenster** (⌘,): sechs Tabs (Allgemein, Maus, Geräte, Apps, Statistik, Pro), jeweils mit kleinem Seitenmenü (z. B. Maus → Bewegung · Trackpads · Scrollen), dazu eine **durchsuchbare Hilfe**.
@@ -45,7 +70,7 @@ Neu gebaute Kopien enthalten den Text offline unter **Über ExactMouse Redux →
 - **Pro-Funktionen** (im Early Access kostenlos): **stufenlose Linear-Feineinstellung** (0,10–4,00× in 0,01er-Schritten, per Feinregler, Zahlenfeld und Pfeilen), Einstellungen pro Gerät, **Profile pro App** (z. B. nur im Spiel 1:1), Scroll-Beschleunigung aus, Scrollrichtung nur für die Maus umkehren, dazu die Diagnose, der automatische Spielmodus und Akku-Warnungen. Der **Pro-Tab** zeigt alles auf einen Blick.
 - **Tempo ohne Beschleunigung:** ein Regler von 0,3× bis 2,6×, immer linear und nie eine Kurve. In der Mitte steht roh 1:1.
 - **Signierte Updates:** eine tägliche Prüfung über GitHub-Releases und Installation mit einem Klick. Jedes Update ist mit dem privaten Schlüssel des Entwicklers signiert (Ed25519), und die App installiert nur Updates mit passender Signatur. Prüfsumme und Code-Signatur werden ebenfalls geprüft.
-- **Kurze Einrichtung beim ersten Start:** „Wofür nutzt du deine Maus?" (Gaming, Design & Foto, Büro) setzt einen passenden Startpunkt. Berechtigungen werden erklärt und erst erfragt, wenn eine Funktion sie braucht.
+- **Kurze Einrichtung beim ersten Start:** „Wofür nutzt du deine Maus?“ (Gaming, Design & Foto, Büro) setzt einen passenden Startpunkt. Berechtigungen werden erklärt und erst erfragt, wenn eine Funktion sie braucht.
 - **Mehrere Mäuse, Controller und Fernbedienungen:** Jede Maus wird umgestellt, und du kannst wählen, welches Hauptgerät oben im Menü steht. Gamecontroller, Presenter/Fernbedienungen und Grafiktabletts werden erkannt und bleiben unverändert, außer du beziehst sie ein. Virtuelle Geräte (z. B. Karabiner) werden mit umgestellt.
 - **Aim-Check für Shooter (Pro):** echte DPI aus den rohen Sensordaten im Vergleich zur eingestellten, Abfragerate-Check (1K–8K), Sens-Match nach Maus- oder DPI-Wechsel, Vergleich mit CS2-Profis und Mausreport als Bild.
 - **Gamepads (Pro, Beta):** Live-Ansicht, Drift-Check mit Kalibrierung, Kreis- und Touchpad-Test und den Mac mit Xbox-, PlayStation-, Switch-Pro- oder 8BitDo-Controllern steuern (Zeiger, Scrollen, Touchpad, jede Taste belegbar).
@@ -55,8 +80,8 @@ Neu gebaute Kopien enthalten den Text offline unter **Über ExactMouse Redux →
 - **Auch für Trackpads:** Das eingebaute Trackpad und das Magic Trackpad bewegen sich in allen Modi ebenfalls 1:1. Das ist standardmäßig an und lässt sich unter **Einstellungen → Maus → Auch für Trackpads** abschalten. Das Detail-Fenster zeigt dazu Zeigertempo, Tippen zum Klicken, Force Click und Akku.
 - **Akku in der Menüleiste:** eine kleine stehende Batterie links neben dem Maus-Icon bei kabellosen Mäusen, rot ab 15 %. Den genauen Wert zeigt der Hinweis beim Drüberfahren.
 - Angeschlossene Mäuse mit Hersteller, Verbindungsart (USB-Kabel, Funk über USB-Empfänger, Bluetooth), Akku und Abfragerate.
-- **Maus-Details & Messung**: Abfragerate (live gemessen), Qualität der Übertragung bzw. Funkverbindung, Bluetooth-Signal als Balken und Wort (*Ausgezeichnet / Gut / Mittel / Schwach*, dBm in Klammern) eine **DPI-Messung** mit Lineal und Leertaste. Bei **Logitech-Mäusen** wird die eingestellte DPI direkt aus der Maus gelesen.
-- **Vier Menüleisten-Stile** nach dem Vorbild hochwertiger Mac-Tools: *Farbig* (Standard), *Monochrom*, *Zeiger* und ein kompaktes *1:1*-Badge.
+- **Maus-Details & Messung**: Abfragerate (live gemessen), Qualität der Übertragung bzw. Funkverbindung, Bluetooth-Signal als Balken und Wort (*Ausgezeichnet / Gut / Mittel / Schwach*, dBm in Klammern) und eine **DPI-Messung** mit Lineal und Leertaste. Bei **Logitech-Mäusen** wird die eingestellte DPI direkt aus der Maus gelesen.
+- **Vier Menüleisten-Stile** nach dem Vorbild hochwertiger Mac-Tools: *Farbig* (Standard), *Monochrom*, *Zeiger* und *Kompakt* mit einem kleinen 1:1-Badge.
 - Startet auf Wunsch bei der Anmeldung. Deutsch und Englisch, je nach Systemsprache.
 
 ## Installation
@@ -73,10 +98,10 @@ Das Skript lädt die neueste Version, prüft die Prüfsumme, installiert nach `/
 
 1. **[ExactMouseRedux.dmg](https://github.com/iamadesignerusually/ExactMouse-Redux/releases/latest/download/ExactMouseRedux.dmg)** laden. Der Link liefert immer die neueste Version, ältere stehen unter [Releases](https://github.com/iamadesignerusually/ExactMouse-Redux/releases).
 2. Öffnen und die App in **Programme** ziehen.
-3. Die App starten. Weil sie kostenlos und nicht von Apple notarisiert ist, meldet macOS „konnte nicht überprüft werden". Auf **Fertig** klicken.
+3. Die App starten. Weil sie kostenlos und nicht von Apple notarisiert ist, meldet macOS „konnte nicht überprüft werden“. Auf **Fertig** klicken.
 4. **Systemeinstellungen → Datenschutz & Sicherheit** öffnen, nach unten scrollen, bei *ExactMouse Redux* auf **Dennoch öffnen** klicken und mit dem Passwort bestätigen. Das ist nur einmal nötig.
 
-Voraussetzung ist macOS 14.4 oder neuer. Für die Messungen im Detail-Fenster braucht die App die Berechtigung *Eingabeüberwachung*. Die Messdaten sind als lokal verarbeitet dokumentiert; siehe [LEGAL.md](LEGAL.md) zu Update-Anfragen und zur noch erforderlichen Datenschutzprüfung.
+Voraussetzung ist macOS 14.4 oder neuer. Bei Intel-Macs ist macOS 26 die letzte Version, weil macOS 27 nur noch auf Apple Silicon läuft. Für die Messungen im Detail-Fenster braucht die App die Berechtigung *Eingabeüberwachung*. Die Messdaten sind als lokal verarbeitet dokumentiert; siehe [LEGAL.md](LEGAL.md) zu Update-Anfragen und zur noch erforderlichen Datenschutzprüfung.
 
 ## Häufige Fragen
 
@@ -84,9 +109,9 @@ Voraussetzung ist macOS 14.4 oder neuer. Für die Messungen im Detail-Fenster br
 
 **Das SteelSeries ExactMouse Tool geht unter macOS 27 nicht mehr. Was tun?** ExactMouse Redux installieren. Es übernimmt Modus und Einstellungen des Originals automatisch. Danach das Original beenden und aus den Anmeldeobjekten entfernen.
 
-**Funktioniert es nur mit SteelSeries-Mäusen?** Nein, mit jeder Maus und auch mit dem MacBook-Trackpad bzw. Magic Trackpad (abschaltbar über „Auch für Trackpads").
+**Funktioniert es nur mit SteelSeries-Mäusen?** Nein, mit jeder Maus und auch mit dem MacBook-Trackpad bzw. Magic Trackpad (abschaltbar über „Auch für Trackpads“).
 
-**Warum fühlt sich das Trackpad langsamer an?** Ohne Beschleunigung fällt der Tempo-Schub bei schnellen Wischbewegungen weg. Der Tempo-Regler in den Systemeinstellungen wirkt dann nicht. Wer das nicht mag, schaltet „Auch für Trackpads" unter Einstellungen → Maus aus.
+**Warum fühlt sich das Trackpad langsamer an?** Ohne Beschleunigung fällt der Tempo-Schub bei schnellen Wischbewegungen weg. Der Tempo-Regler in den Systemeinstellungen wirkt dann nicht. Wer das nicht mag, schaltet „Auch für Trackpads“ unter Einstellungen → Maus aus.
 
 **Kann es die DPI auslesen?** Die in der Maus gespeicherte DPI-Stufe kann macOS nicht lesen. Redux kann sie aber **messen**.
 
