@@ -3,6 +3,29 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [3.19.0] – 2026-12-28
+
+Works on both: macOS 14.4–26 keeps the proven behaviour, macOS 27 gets its own path only where Apple changed something.
+
+### Fixed
+- **Logitech mice over Bluetooth LE** (e.g. MX Master 3, M720 Triathlon) were skipped and kept their acceleration, because they report "Keyboard" as the primary usage of their mouse service (reported on macOS 26.6 and 27.2). They are now switched like every mouse when they list a mouse usage and are named like a mouse; keyboards with a mouse collection (e.g. Keychron) stay untouched as before.
+- Acceleration is re-applied right away when the screen saver ends, the screen is unlocked or the session becomes active again, not only on the next 5 s tick (macOS can put the value back there).
+- **macOS 27:** "Open Settings…" leads to the list of allowed apps again. The old link opened the general Accessibility settings there.
+- **Statistics:** with a German system, months and weekdays now appear in German too ("28. Dez.", "Mo") instead of "28. Dec" and "Mon".
+- **Statistics:** the last date below "Pointer distance – last 30 days" is no longer cut off at the start of a week. The dates now sit centred below today's bar and every seventh bar before it.
+- **Statistics:** "What do you do when?" shows the hour 23 below the last bar, and the outer bars stay inside the card.
+
+### Changed
+- **Permissions per macOS version.** Button mapping, macros, reverse scrolling and gamepad pointer control check *Accessibility* on macOS 14.4–26 (unchanged) and the right to post events on macOS 27, which checks that right separately. The texts name the pane as the running version calls it: "Device Control and Data Access" on macOS 27, "System & App Protection Override" from 27.3. If macOS refuses although the check says yes, the app now shows the permission as missing instead of failing silently.
+- After writing a mouse value the app reads it back; if macOS keeps the old value it writes once more and otherwise lists the device in the diagnostic report.
+- The diagnostic report shows the macOS version and which permission path is in use.
+- Self test: new checks for the keyboard/mouse decision, for both version branches (14.4–26 and 27) and for the dates in the statistics.
+- About: the license section says that the license and EULA text on GitHub is a draft for legal review. The button opens it there; the app does not contain it.
+- README: Apple Silicon macOS 14.4–27, Intel macOS 14.4–26 (macOS 27 does not run on Intel Macs).
+
+### Corrected
+- Entries for 2.0.0 and 2.6.0 named macOS 27; those observations were made on macOS 26. A practical test on macOS 27 is still open.
+
 ## [3.18.0] – 2026-10-24
 
 ### Added

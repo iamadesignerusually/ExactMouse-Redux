@@ -21,7 +21,7 @@ That is what inspired **ExactMouse Redux**: an independent rebuild from scratch 
 
 [Deutsch](README.de.md) · [Legal notice](LEGAL.md) · [License & EULA (draft)](LICENSE)
 
-Newly built copies include the text offline under **About ExactMouse Redux → License & EULA**. Existing release downloads are unchanged. It remains a draft for legal review; reading it does not establish acceptance.
+The release downloads do not contain this text; **About ExactMouse Redux → License & EULA** opens it on GitHub. It remains a draft for legal review; reading it does not establish acceptance.
 
 > [!IMPORTANT]
 > **Unofficial community project, not a SteelSeries product.** It is not affiliated with, endorsed, sponsored or supported by SteelSeries ApS.
