@@ -6,6 +6,10 @@ description: >-
   Unofficial, not affiliated with SteelSeries.
 author: Maximilian Dahl
 lang: en
+# The page theme prints "This site is open source" as soon as GitHub finds a license file.
+# The app is proprietary, so that line stays off.
+github:
+  license: false
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
