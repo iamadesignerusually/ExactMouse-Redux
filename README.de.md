@@ -19,9 +19,9 @@ Das war die Inspiration für **ExactMouse Redux**: ein eigenständiger Neubau f�
   <br><sub>Kostenlos · Apple Silicon: macOS 14.4 – 27 · Intel: macOS 14.4 – 26 · <a href="https://github.com/iamadesignerusually/ExactMouse-Redux/releases">alle Versionen</a> · <a href="CHANGELOG.md">Changelog</a></sub>
 </p>
 
-[English](README.md) · [Rechtliche Hinweise](LEGAL.md) · [Lizenz & EULA (Entwurf)](LICENSE)
+[English](README.md) · [Rechtliche Hinweise](LEGAL.md) · [Lizenz & EULA](LICENSE)
 
-Die Release-Downloads enthalten diesen Text nicht; **Über ExactMouse Redux → Lizenz & EULA** öffnet ihn auf GitHub. Er bleibt ein Entwurf zur rechtlichen Prüfung; das Lesen begründet keine Zustimmung.
+In der App findest du die Lizenz unter **Über ExactMouse Redux → Lizenz & EULA**. Sie ist auf Englisch.
 
 > [!IMPORTANT]
 > **Inoffizielles Projekt, kein Produkt von SteelSeries.** Es ist nicht mit SteelSeries ApS verbunden und wird von SteelSeries weder unterstützt noch gesponsert oder autorisiert.
@@ -123,4 +123,4 @@ Warum das Original nicht mehr funktioniert, steht in der [englischen README](REA
 
 ## Autor & Lizenz
 
-Entwickelt von **Maximilian Dahl** ([@iamadesignerusually](https://github.com/iamadesignerusually)). © 2026 Maximilian Dahl, alle Rechte vorbehalten. ExactMouse Redux ist proprietäre Software, siehe [Lizenzhinweis und EULA-Entwurf](LICENSE). Versionen bis 3.7.5 wurden unter der MIT-Lizenz veröffentlicht; diese Rechte gelten weiter, auch für später wiederverwendete MIT-lizenzierte Bestandteile. Der englische [EULA-Entwurf](LICENSE) ist für die rechtliche Prüfung und spätere wirksame Einbeziehung bestimmt. Er ersetzt keine bestehenden Lizenzen und startet keinen Pro-Verkauf. Marken, Datenschutz und Haftung: [LEGAL.md](LEGAL.md). Fehler und Ideen gern als [Issue](https://github.com/iamadesignerusually/ExactMouse-Redux/issues).
+Entwickelt von **Maximilian Dahl** ([@iamadesignerusually](https://github.com/iamadesignerusually)). © 2026 Maximilian Dahl, alle Rechte vorbehalten. ExactMouse Redux ist proprietäre Software, siehe [Lizenzvertrag](LICENSE) (auf Englisch). Versionen bis 3.7.5 wurden unter der MIT-Lizenz veröffentlicht; diese Rechte gelten weiter, auch für später wiederverwendete MIT-lizenzierte Bestandteile. Der Lizenzvertrag ersetzt keine bestehenden Lizenzen und startet keinen Pro-Verkauf. Marken, Datenschutz und Haftung: [LEGAL.md](LEGAL.md). Fehler und Ideen gern als [Issue](https://github.com/iamadesignerusually/ExactMouse-Redux/issues).

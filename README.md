@@ -19,9 +19,9 @@ That is what inspired **ExactMouse Redux**: an independent rebuild from scratch 
   <br><sub>Free · Apple Silicon: macOS 14.4 – 27 · Intel: macOS 14.4 – 26 · <a href="https://github.com/iamadesignerusually/ExactMouse-Redux/releases">all versions</a> · <a href="CHANGELOG.md">changelog</a></sub>
 </p>
 
-[Deutsch](README.de.md) · [Legal notice](LEGAL.md) · [License & EULA (draft)](LICENSE)
+[Deutsch](README.de.md) · [Legal notice](LEGAL.md) · [License & EULA](LICENSE)
 
-The release downloads do not contain this text; **About ExactMouse Redux → License & EULA** opens it on GitHub. It remains a draft for legal review; reading it does not establish acceptance.
+In the app, you find the license under **About ExactMouse Redux → License & EULA**.
 
 > [!IMPORTANT]
 > **Unofficial community project, not a SteelSeries product.** It is not affiliated with, endorsed, sponsored or supported by SteelSeries ApS.
@@ -174,4 +174,4 @@ Releases follow [Semantic Versioning](https://semver.org) and are tagged `vX.Y.Z
 
 <sub>Keywords: SteelSeries ExactMouse Tool for Mac, ExactMouse macOS 27, disable mouse acceleration Mac, turn off mouse acceleration macOS, raw mouse input Mac, linear mouse movement, mouse acceleration fix for gaming on macOS, Apple Silicon.</sub>
 
-Made by **Maximilian Dahl** ([@iamadesignerusually](https://github.com/iamadesignerusually)). © 2026 Maximilian Dahl. All rights reserved. ExactMouse Redux is proprietary software, see the [license notice and EULA draft](LICENSE). Versions up to 3.7.5 were published under the MIT License; those grants remain in effect, including for MIT-licensed portions reused later. The English [EULA draft](LICENSE) is for legal review and future valid incorporation; it does not replace existing licenses or start Pro sales. See [LEGAL.md](LEGAL.md) for the trademark, privacy and liability notice. Bug reports and ideas are welcome as [issues](https://github.com/iamadesignerusually/ExactMouse-Redux/issues).
+Made by **Maximilian Dahl** ([@iamadesignerusually](https://github.com/iamadesignerusually)). © 2026 Maximilian Dahl. All rights reserved. ExactMouse Redux is proprietary software, see the [license agreement](LICENSE). Versions up to 3.7.5 were published under the MIT License; those grants remain in effect, including for MIT-licensed portions reused later. The license agreement does not replace existing licenses or start Pro sales. See [LEGAL.md](LEGAL.md) for the trademark, privacy and liability notice. Bug reports and ideas are welcome as [issues](https://github.com/iamadesignerusually/ExactMouse-Redux/issues).

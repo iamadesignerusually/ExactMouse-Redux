@@ -1,22 +1,15 @@
 ExactMouse Redux — End User License Agreement
 
-DRAFT FOR LEGAL REVIEW — NOT APPROVED FOR DISTRIBUTION.
-
 Copyright © 2026 Maximilian Dahl. All rights reserved.
 
-This English draft prepares terms for future proprietary releases. It must be
-reviewed by qualified legal counsel, made publicly accessible, included with
-the relevant distribution and validly agreed where required before use as
-distribution terms. Publishing this draft does not change existing contracts,
-establish user acceptance or start Pro sales.
+These terms do not change existing contracts or start Pro sales.
 
 1. Scope and agreement
 
 This agreement is between Maximilian Dahl (the licensor) and the person or
-organisation using ExactMouse Redux (the licensee). It applies only to future
-versions distributed with these terms for which they have been validly agreed.
-Installing, downloading, using or updating the app does not by itself establish
-agreement to this draft. It does not apply retroactively.
+organisation using ExactMouse Redux (the licensee). It applies only to versions
+distributed with these terms and, where the law requires agreement, once they
+have been validly agreed. It does not apply retroactively.
 
 ExactMouse Redux has been distributed as proprietary software since version
 3.8.0. Existing valid licenses and entitlements remain in effect under their
@@ -37,13 +30,13 @@ others, subject to sections 4 and 5.
 3. Pro and Early Access
 
 Pro features are currently unlocked without payment during Early Access. This
-draft does not require payment for that access or activate a checkout, paid
+agreement does not require payment for that access or activate a checkout, paid
 license check or trial.
 
 Once Pro sales begin, use of paid Pro features in future releases requires a
 valid Pro license. Before purchase, the offer must state the price, included
 features, license duration, permitted users and installations, and any update
-or renewal entitlements. This draft creates no subscription and promises no
+or renewal entitlements. This agreement creates no subscription and promises no
 lifetime updates. A Pro license may be used by the purchasing person or
 organisation within the agreed entitlement, subject to applicable law.
 
@@ -66,7 +59,7 @@ MIT notice is preserved in the appendix and applies to that earlier material.
 
 Third-party material retains its own licenses and copyright notices. Where an
 applicable third-party license grants rights for a component, that license
-governs the component. This draft grants no new MIT license for proprietary
+governs the component. This agreement grants no new MIT license for proprietary
 material and does not claim ownership of third-party works.
 
 5. Restrictions and statutory rights
@@ -101,7 +94,7 @@ replace applicable third-party privacy information.
 
 7. Warranty, liability and ending use
 
-Statutory warranty, defect, liability and consumer rights apply. This draft
+Statutory warranty, defect, liability and consumer rights apply. This agreement
 does not exclude or limit them and adds no separate contractual warranty.
 Future Pro purchases must be accompanied by legally required information about
 the seller, payment, withdrawal, remedies and support.
@@ -119,39 +112,6 @@ ExactMouse Redux is an independent, unofficial project. It is not affiliated
 with, endorsed, sponsored or supported by SteelSeries ApS. SteelSeries and
 ExactMouse are trademarks or registered trademarks of SteelSeries ApS. See
 LEGAL.md for the existing attribution and trademark notice.
-
-Maintainer prerequisites — not additional end-user terms
-
-- Obtain legal review of ownership, contributor permissions, employment-related
-  rights, and AI-assisted code and asset provenance and protectability;
-  actual binary provenance and privacy behaviour; commercial use of
-  the app name and SteelSeries trademarks (a disclaimer is not legal clearance);
-  the MIT/proprietary boundary and reused portions; permitted users
-  and installations; consumer rights, liability, termination and the languages
-  required in the intended markets.
-- Preserve the original MIT notice in the appendix and all applicable third-party
-  notices with relevant distributions. Map reused portions across the 3.8.0
-  transition against the source and archives; the public project repository no
-  longer contains app source.
-- Publish the reviewed terms and include them with downloads and the app.
-  Source builds bundle the canonical LICENSE and LEGAL.md before signing.
-  About > License & EULA reads the bundled LICENSE offline, with the public
-  repository copy as a fallback. Both repository READMEs link to this draft;
-  existing release downloads have not been rebuilt by these source changes.
-  Verify the release, installer and update paths and implement valid presentation
-  and agreement where required. Reading this draft establishes no acceptance.
-  The public installer currently has no license presentation or agreement step.
-  The About license summary identifies the draft and preserves earlier rights.
-  Reconcile the remaining embedded Help, privacy text and Pro-offer wording with
-  the reviewed terms and actual behaviour before a release uses them.
-- Before Pro sales, confirm the actual offer, seller/contact information,
-  purchase and withdrawal disclosures and payment/license system. Assess provider
-  identification and accurate, separate privacy disclosures for the actual data
-  flows, including for the free edition. Review applicable electronic
-  withdrawal-function requirements before enabling online sales. Review the
-  implemented user-started seven-day trial and Early Access transition. No seller
-  address, checkout provider, price, governing-law clause or court venue is
-  supplied by this draft.
 
 Appendix: original MIT notice for previously MIT-licensed material
 
