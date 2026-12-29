@@ -111,8 +111,7 @@ Uninstall: `… | bash -s -- --uninstall`, and add `--purge` to remove the setti
 
 1. Download **[ExactMouseRedux.dmg](https://github.com/iamadesignerusually/ExactMouse-Redux/releases/latest/download/ExactMouseRedux.dmg)**. This link always gives you the newest version; older versions are under [Releases](https://github.com/iamadesignerusually/ExactMouse-Redux/releases).
 2. Open it and drag the app into **Applications**.
-3. Start the app. The app is free and not notarized by Apple, so macOS says it *"could not verify"* the app. Click **Done**.
-4. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to *ExactMouse Redux*, then confirm with your password. You only have to do this once.
+3. Start the app and confirm with **Open** that you downloaded it from the internet. The app is signed with a Developer ID and notarized by Apple.
 
 Requires **macOS 14.4 or later**, on Apple Silicon or Intel (universal binary). Intel Macs end with macOS 26, because macOS 27 runs on Apple Silicon only.
 

@@ -3,6 +3,12 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [3.19.1] – 2026-12-29
+
+### Changed
+- **No more warning on first launch.** The app is now signed with a Developer ID and notarized by Apple, so "Open Anyway" in System Settings is no longer needed. If you allowed Input Monitoring or Accessibility before, macOS may ask once more after this update.
+- **License:** the license agreement is final and no longer a draft. The app now contains it, so About → License & EULA opens it offline.
+
 ## [3.19.0] – 2026-12-28
 
 Works on both: macOS 14.4–26 keeps the proven behaviour, macOS 27 gets its own path only where Apple changed something.

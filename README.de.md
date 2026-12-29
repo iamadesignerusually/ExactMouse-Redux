@@ -98,8 +98,7 @@ Das Skript lädt die neueste Version, prüft die Prüfsumme, installiert nach `/
 
 1. **[ExactMouseRedux.dmg](https://github.com/iamadesignerusually/ExactMouse-Redux/releases/latest/download/ExactMouseRedux.dmg)** laden. Der Link liefert immer die neueste Version, ältere stehen unter [Releases](https://github.com/iamadesignerusually/ExactMouse-Redux/releases).
 2. Öffnen und die App in **Programme** ziehen.
-3. Die App starten. Weil sie kostenlos und nicht von Apple notarisiert ist, meldet macOS „konnte nicht überprüft werden“. Auf **Fertig** klicken.
-4. **Systemeinstellungen → Datenschutz & Sicherheit** öffnen, nach unten scrollen, bei *ExactMouse Redux* auf **Dennoch öffnen** klicken und mit dem Passwort bestätigen. Das ist nur einmal nötig.
+3. Die App starten und mit **Öffnen** bestätigen, dass sie aus dem Internet stammt. Sie ist mit einer Developer ID signiert und von Apple notarisiert.
 
 Voraussetzung ist macOS 14.4 oder neuer. Bei Intel-Macs ist macOS 26 die letzte Version, weil macOS 27 nur noch auf Apple Silicon läuft. Für die Messungen im Detail-Fenster braucht die App die Berechtigung *Eingabeüberwachung*. Die Messdaten sind als lokal verarbeitet dokumentiert; siehe [LEGAL.md](LEGAL.md) zu Update-Anfragen und zur noch erforderlichen Datenschutzprüfung.
 
